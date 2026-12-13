@@ -3,184 +3,184 @@
  "summary": {
   "categories": {
    "ai_inference": {
-    "dead_listing": 71,
+    "dead_listing": 61,
     "live_catalogue_signal": 13,
-    "live_minimal": 102,
+    "live_minimal": 101,
     "live_noise": 9,
-    "resources": 9631,
-    "unprobed": 50,
-    "verified_entity_paid": 9263,
-    "verified_paid": 123
+    "resources": 9681,
+    "unprobed": 70,
+    "verified_entity_paid": 9307,
+    "verified_paid": 120
    },
    "blockchain_data": {
-    "dead_listing": 95,
+    "dead_listing": 98,
     "live_catalogue_signal": 27,
     "live_minimal": 65,
     "live_noise": 26,
-    "resources": 6194,
-    "unprobed": 116,
-    "verified_entity_paid": 5738,
-    "verified_paid": 127
+    "resources": 6235,
+    "unprobed": 127,
+    "verified_entity_paid": 5766,
+    "verified_paid": 126
    },
    "data_transformation": {
     "dead_listing": 3,
     "live_catalogue_signal": 21,
-    "live_minimal": 17,
+    "live_minimal": 19,
     "live_noise": 0,
-    "resources": 2052,
-    "unprobed": 11,
-    "verified_entity_paid": 1964,
-    "verified_paid": 36
+    "resources": 2102,
+    "unprobed": 15,
+    "verified_entity_paid": 2007,
+    "verified_paid": 37
    },
    "developer_tools": {
     "dead_listing": 10,
     "live_catalogue_signal": 16,
-    "live_minimal": 18,
+    "live_minimal": 17,
     "live_noise": 1,
-    "resources": 1821,
+    "resources": 1876,
     "unprobed": 26,
-    "verified_entity_paid": 1718,
+    "verified_entity_paid": 1774,
     "verified_paid": 32
    },
    "document_processing": {
-    "dead_listing": 12,
+    "dead_listing": 7,
     "live_catalogue_signal": 11,
-    "live_minimal": 20,
+    "live_minimal": 21,
     "live_noise": 1,
     "resources": 1590,
-    "unprobed": 12,
-    "verified_entity_paid": 1495,
-    "verified_paid": 39
+    "unprobed": 14,
+    "verified_entity_paid": 1496,
+    "verified_paid": 40
    },
    "identity_reputation": {
-    "dead_listing": 17,
+    "dead_listing": 16,
     "live_catalogue_signal": 2,
     "live_minimal": 6,
     "live_noise": 2,
-    "resources": 1537,
-    "unprobed": 23,
-    "verified_entity_paid": 1460,
-    "verified_paid": 27
+    "resources": 1564,
+    "unprobed": 27,
+    "verified_entity_paid": 1483,
+    "verified_paid": 28
    },
    "market_data": {
-    "dead_listing": 37,
+    "dead_listing": 33,
     "live_catalogue_signal": 4,
     "live_minimal": 13,
     "live_noise": 1,
-    "resources": 1961,
-    "unprobed": 51,
-    "verified_entity_paid": 1819,
+    "resources": 2032,
+    "unprobed": 48,
+    "verified_entity_paid": 1897,
     "verified_paid": 36
    },
    "media": {
-    "dead_listing": 13,
+    "dead_listing": 12,
     "live_catalogue_signal": 5,
     "live_minimal": 4,
     "live_noise": 0,
-    "resources": 1511,
-    "unprobed": 114,
+    "resources": 1588,
+    "unprobed": 193,
     "verified_entity_paid": 1355,
-    "verified_paid": 20
+    "verified_paid": 19
    },
    "news_intelligence": {
-    "dead_listing": 11,
+    "dead_listing": 9,
     "live_catalogue_signal": 10,
     "live_minimal": 9,
     "live_noise": 0,
-    "resources": 761,
-    "unprobed": 9,
-    "verified_entity_paid": 713,
-    "verified_paid": 9
+    "resources": 766,
+    "unprobed": 10,
+    "verified_entity_paid": 718,
+    "verified_paid": 10
    },
    "other": {
     "dead_listing": 132,
-    "live_catalogue_signal": 120,
-    "live_minimal": 136,
-    "live_noise": 12,
-    "resources": 15970,
-    "unprobed": 284,
-    "verified_entity_paid": 14946,
-    "verified_paid": 340
+    "live_catalogue_signal": 119,
+    "live_minimal": 123,
+    "live_noise": 16,
+    "resources": 16042,
+    "unprobed": 274,
+    "verified_entity_paid": 15040,
+    "verified_paid": 338
    },
    "search": {
-    "dead_listing": 4,
+    "dead_listing": 3,
     "live_catalogue_signal": 11,
     "live_minimal": 1,
     "live_noise": 0,
-    "resources": 267,
-    "unprobed": 5,
-    "verified_entity_paid": 234,
+    "resources": 270,
+    "unprobed": 6,
+    "verified_entity_paid": 237,
     "verified_paid": 12
    },
    "social_data": {
-    "dead_listing": 3,
+    "dead_listing": 2,
     "live_catalogue_signal": 1,
     "live_minimal": 4,
     "live_noise": 0,
-    "resources": 401,
+    "resources": 396,
     "unprobed": 34,
-    "verified_entity_paid": 352,
+    "verified_entity_paid": 348,
     "verified_paid": 7
    },
    "translation": {
-    "dead_listing": 1,
+    "dead_listing": 0,
     "live_catalogue_signal": 2,
     "live_minimal": 0,
     "live_noise": 0,
-    "resources": 109,
+    "resources": 93,
     "unprobed": 0,
-    "verified_entity_paid": 106,
+    "verified_entity_paid": 91,
     "verified_paid": 0
    },
    "utility": {
-    "dead_listing": 13,
+    "dead_listing": 12,
     "live_catalogue_signal": 7,
     "live_minimal": 13,
     "live_noise": 0,
-    "resources": 1063,
-    "unprobed": 5,
-    "verified_entity_paid": 1005,
-    "verified_paid": 20
+    "resources": 1106,
+    "unprobed": 3,
+    "verified_entity_paid": 1052,
+    "verified_paid": 19
    },
    "verification": {
-    "dead_listing": 34,
+    "dead_listing": 26,
     "live_catalogue_signal": 6,
-    "live_minimal": 56,
-    "live_noise": 37,
-    "resources": 3327,
-    "unprobed": 36,
-    "verified_entity_paid": 3075,
-    "verified_paid": 83
+    "live_minimal": 57,
+    "live_noise": 38,
+    "resources": 3359,
+    "unprobed": 35,
+    "verified_entity_paid": 3115,
+    "verified_paid": 82
    },
    "weather_geospatial": {
-    "dead_listing": 14,
+    "dead_listing": 12,
     "live_catalogue_signal": 13,
     "live_minimal": 28,
     "live_noise": 2,
-    "resources": 1189,
-    "unprobed": 13,
-    "verified_entity_paid": 1096,
-    "verified_paid": 23
+    "resources": 1185,
+    "unprobed": 14,
+    "verified_entity_paid": 1094,
+    "verified_paid": 22
    },
    "web_extraction": {
-    "dead_listing": 3,
+    "dead_listing": 2,
     "live_catalogue_signal": 3,
-    "live_minimal": 2,
+    "live_minimal": 1,
     "live_noise": 0,
-    "resources": 507,
-    "unprobed": 14,
-    "verified_entity_paid": 469,
+    "resources": 515,
+    "unprobed": 13,
+    "verified_entity_paid": 480,
     "verified_paid": 16
    }
   },
-  "entities": 2395,
-  "generated_at": "2026-12-12T06:03:16Z",
+  "entities": 2399,
+  "generated_at": "2026-12-13T07:43:43Z",
   "history": {
-   "complete_snapshots": 264,
+   "complete_snapshots": 268,
    "first": "2026-09-14T10:53:22Z",
-   "last": "2026-12-11T22:32:14Z"
+   "last": "2026-12-13T00:56:32Z"
   },
-  "live_resources": 1807,
+  "live_resources": 1793,
   "method": {
    "catalogue": "CDP x402 Bazaar discovery list, full offset traversal every 6 hours since 2026-09-14.",
    "noise": "qualification_burst = a provider's listings showing identical tiny calls==payers stamped in the same minute; such counters are index pings, not demand.",
@@ -189,38 +189,38 @@
    "verdict": "verified_paid = live and at least one on-chain payer in 30 days to this resource's own payTo that is not a listed seller; verified_entity_paid = same evidence but the payTo is shared by several listings, so only the operator is verified; live_catalogue_signal = live with >=3 reported payers and no noise label; dead_listing = last probe unreachable, 5xx or 404."
   },
   "noise_labels": {
-   "concentrated_payer": 72,
-   "metrics_missing": 236,
-   "no_calls": 21,
-   "none": 5806,
-   "one_call_per_payer": 3817,
-   "qualification_burst": 16522,
-   "single_payer": 23417
+   "concentrated_payer": 76,
+   "metrics_missing": 210,
+   "no_calls": 19,
+   "none": 5933,
+   "one_call_per_payer": 3941,
+   "qualification_burst": 16695,
+   "single_payer": 23526
   },
-  "probed_resources": 49891,
-  "resources_listed": 49891,
-  "resources_with_onchain_payments": 1069,
+  "probed_resources": 50400,
+  "resources_listed": 50400,
+  "resources_with_onchain_payments": 1062,
   "settlement_coverage": {
    "network": "eip155:8453",
-   "to_block": 69270552,
-   "updated_at": "2026-12-12T03:31:15Z"
+   "to_block": 69732064,
+   "updated_at": "2026-12-13T05:11:11Z"
   },
-  "snapshot_completed_at": "2026-12-11T22:32:14Z",
-  "snapshot_id": "20261211T221812Z",
+  "snapshot_completed_at": "2026-12-13T00:56:32Z",
+  "snapshot_id": "20261213T004158Z",
   "verdicts": {
-   "dead_listing": 473,
-   "live_catalogue_signal": 272,
-   "live_minimal": 494,
-   "live_noise": 91,
-   "unprobed": 803,
-   "verified_entity_paid": 46808,
-   "verified_paid": 950
+   "dead_listing": 438,
+   "live_catalogue_signal": 271,
+   "live_minimal": 482,
+   "live_noise": 96,
+   "unprobed": 909,
+   "verified_entity_paid": 47260,
+   "verified_paid": 944
   }
  },
  "top_entities": [
   {
-   "catalogue_calls_30d": 21109,
-   "catalogue_payers_30d": 21101,
+   "catalogue_calls_30d": 21011,
+   "catalogue_payers_30d": 21003,
    "hostnames": [
     "keyring-agent.blockchhub.link"
    ],
@@ -230,14 +230,14 @@
    "resources_clean": 3,
    "settlement": {
     "days_active_30d": 27,
-    "payments_30d": 21050,
+    "payments_30d": 21096,
     "repeat_payers_30d": 4,
-    "unique_payers_30d": 21035
+    "unique_payers_30d": 21081
    }
   },
   {
-   "catalogue_calls_30d": 520,
-   "catalogue_payers_30d": 98,
+   "catalogue_calls_30d": 503,
+   "catalogue_payers_30d": 93,
    "hostnames": [
     "api.bitrefill.com",
     "next.moonbeam.network"
@@ -248,14 +248,14 @@
    "resources_clean": 8,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 5847,
-    "repeat_payers_30d": 35,
-    "unique_payers_30d": 4573
+    "payments_30d": 5834,
+    "repeat_payers_30d": 36,
+    "unique_payers_30d": 4548
    }
   },
   {
-   "catalogue_calls_30d": 2391079,
-   "catalogue_payers_30d": 7066,
+   "catalogue_calls_30d": 2393562,
+   "catalogue_payers_30d": 7070,
    "hostnames": [
     "ax1-new.vercel.app",
     "console.ax1.vc"
@@ -265,15 +265,15 @@
    "resources_burst": 0,
    "resources_clean": 2,
    "settlement": {
-    "days_active_30d": 31,
+    "days_active_30d": 30,
     "payments_30d": 636305,
-    "repeat_payers_30d": 1249,
-    "unique_payers_30d": 2347
+    "repeat_payers_30d": 1234,
+    "unique_payers_30d": 2328
    }
   },
   {
-   "catalogue_calls_30d": 215711,
-   "catalogue_payers_30d": 987,
+   "catalogue_calls_30d": 217030,
+   "catalogue_payers_30d": 983,
    "hostnames": [
     "x402.clashofcoins.com"
    ],
@@ -283,14 +283,14 @@
    "resources_clean": 2,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 217315,
-    "repeat_payers_30d": 899,
-    "unique_payers_30d": 1016
+    "payments_30d": 218573,
+    "repeat_payers_30d": 883,
+    "unique_payers_30d": 1006
    }
   },
   {
-   "catalogue_calls_30d": 1286838,
-   "catalogue_payers_30d": 1922,
+   "catalogue_calls_30d": 1367871,
+   "catalogue_payers_30d": 1945,
    "hostnames": [
     "www.api-xpay.com"
    ],
@@ -300,45 +300,48 @@
    "resources_clean": 13,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 506614,
-    "repeat_payers_30d": 64,
-    "unique_payers_30d": 545
+    "payments_30d": 524344,
+    "repeat_payers_30d": 186,
+    "unique_payers_30d": 678
    }
   },
   {
-   "catalogue_calls_30d": 1074,
-   "catalogue_payers_30d": 33,
+   "catalogue_calls_30d": 4845,
+   "catalogue_payers_30d": 110,
    "hostnames": [
     "api-staging.vapinetwork.ai",
     "api.vapinetwork.ai"
    ],
    "network": "eip155:8453",
-   "resources": 11,
+   "resources": 13,
    "resources_burst": 4,
-   "resources_clean": 6,
+   "resources_clean": 7,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 2663,
-    "repeat_payers_30d": 25,
-    "unique_payers_30d": 446
+    "payments_30d": 5861,
+    "repeat_payers_30d": 31,
+    "unique_payers_30d": 460
    }
   },
   {
    "catalogue_calls_30d": null,
    "catalogue_payers_30d": null,
    "hostnames": [
-    "blockrun-staging-891a952-195102-vbsbhh7lea-uc.a.run.app",
+    "blockrun-staging-6475d2d-032052-vbsbhh7lea-uc.a.run.app",
+    "blockrun-staging-6851337-200819-vbsbhh7lea-uc.a.run.app",
+    "blockrun-staging-8424fe1-042809-vbsbhh7lea-uc.a.run.app",
+    "blockrun-staging-ee6b8cc-182231-vbsbhh7lea-uc.a.run.app",
     "blockrun.ai"
    ],
    "network": "eip155:8453",
-   "resources": 95,
+   "resources": 98,
    "resources_burst": 0,
-   "resources_clean": 86,
+   "resources_clean": 87,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 66833,
-    "repeat_payers_30d": 241,
-    "unique_payers_30d": 440
+    "payments_30d": 66731,
+    "repeat_payers_30d": 238,
+    "unique_payers_30d": 437
    }
   },
   {
@@ -352,32 +355,15 @@
    "resources_burst": 0,
    "resources_clean": 0,
    "settlement": {
-    "days_active_30d": 4,
-    "payments_30d": 1066,
+    "days_active_30d": 3,
+    "payments_30d": 975,
     "repeat_payers_30d": 25,
     "unique_payers_30d": 346
    }
   },
   {
-   "catalogue_calls_30d": 3121,
-   "catalogue_payers_30d": 1657,
-   "hostnames": [
-    "api.onesource.io"
-   ],
-   "network": "eip155:8453",
-   "resources": 68,
-   "resources_burst": 0,
-   "resources_clean": 68,
-   "settlement": {
-    "days_active_30d": 31,
-    "payments_30d": 3374,
-    "repeat_payers_30d": 79,
-    "unique_payers_30d": 333
-   }
-  },
-  {
-   "catalogue_calls_30d": 425,
-   "catalogue_payers_30d": 60,
+   "catalogue_calls_30d": 435,
+   "catalogue_payers_30d": 62,
    "hostnames": [
     "pro-api.coingecko.com"
    ],
@@ -387,14 +373,14 @@
    "resources_clean": 4,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 2569,
-    "repeat_payers_30d": 91,
-    "unique_payers_30d": 324
+    "payments_30d": 2702,
+    "repeat_payers_30d": 97,
+    "unique_payers_30d": 342
    }
   },
   {
-   "catalogue_calls_30d": 25705,
-   "catalogue_payers_30d": 173,
+   "catalogue_calls_30d": 25324,
+   "catalogue_payers_30d": 174,
    "hostnames": [
     "api.aidress.ai",
     "api.exa.ai"
@@ -405,32 +391,31 @@
    "resources_clean": 2,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 33565,
-    "repeat_payers_30d": 100,
-    "unique_payers_30d": 247
+    "payments_30d": 33872,
+    "repeat_payers_30d": 104,
+    "unique_payers_30d": 252
    }
   },
   {
-   "catalogue_calls_30d": 47401,
-   "catalogue_payers_30d": 292,
+   "catalogue_calls_30d": 2502,
+   "catalogue_payers_30d": 957,
    "hostnames": [
-    "enrichx402.com",
-    "stableenrich.dev"
+    "api.onesource.io"
    ],
    "network": "eip155:8453",
-   "resources": 18,
+   "resources": 67,
    "resources_burst": 0,
-   "resources_clean": 13,
+   "resources_clean": 67,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 61408,
-    "repeat_payers_30d": 104,
-    "unique_payers_30d": 245
+    "payments_30d": 2625,
+    "repeat_payers_30d": 79,
+    "unique_payers_30d": 246
    }
   },
   {
-   "catalogue_calls_30d": 512,
-   "catalogue_payers_30d": 313,
+   "catalogue_calls_30d": 517,
+   "catalogue_payers_30d": 309,
    "hostnames": [
     "content.hugen.tokyo",
     "defi.hugen.tokyo",
@@ -445,14 +430,49 @@
     "whale.hugen.tokyo"
    ],
    "network": "eip155:8453",
-   "resources": 31,
+   "resources": 32,
+   "resources_burst": 0,
+   "resources_clean": 13,
+   "settlement": {
+    "days_active_30d": 31,
+    "payments_30d": 537,
+    "repeat_payers_30d": 71,
+    "unique_payers_30d": 246
+   }
+  },
+  {
+   "catalogue_calls_30d": 47353,
+   "catalogue_payers_30d": 294,
+   "hostnames": [
+    "enrichx402.com",
+    "stableenrich.dev"
+   ],
+   "network": "eip155:8453",
+   "resources": 18,
    "resources_burst": 0,
    "resources_clean": 12,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 522,
-    "repeat_payers_30d": 73,
-    "unique_payers_30d": 244
+    "payments_30d": 63590,
+    "repeat_payers_30d": 105,
+    "unique_payers_30d": 242
+   }
+  },
+  {
+   "catalogue_calls_30d": 33049,
+   "catalogue_payers_30d": 280,
+   "hostnames": [
+    "api.vapinetwork.ai"
+   ],
+   "network": "eip155:8453",
+   "resources": 7,
+   "resources_burst": 0,
+   "resources_clean": 7,
+   "settlement": {
+    "days_active_30d": 19,
+    "payments_30d": 36099,
+    "repeat_payers_30d": 120,
+    "unique_payers_30d": 239
    }
   },
   {
@@ -466,49 +486,32 @@
    "resources_burst": 0,
    "resources_clean": 2,
    "settlement": {
-    "days_active_30d": 10,
-    "payments_30d": 655,
-    "repeat_payers_30d": 7,
+    "days_active_30d": 12,
+    "payments_30d": 672,
+    "repeat_payers_30d": 8,
     "unique_payers_30d": 234
    }
   },
   {
-   "catalogue_calls_30d": 10015,
-   "catalogue_payers_30d": 802,
+   "catalogue_calls_30d": null,
+   "catalogue_payers_30d": null,
    "hostnames": [
     "agent402.tools"
    ],
    "network": "eip155:8453",
-   "resources": 656,
+   "resources": 657,
    "resources_burst": 0,
-   "resources_clean": 66,
+   "resources_clean": 63,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 20520,
-    "repeat_payers_30d": 104,
-    "unique_payers_30d": 231
+    "payments_30d": 20453,
+    "repeat_payers_30d": 105,
+    "unique_payers_30d": 230
    }
   },
   {
-   "catalogue_calls_30d": 31163,
-   "catalogue_payers_30d": 244,
-   "hostnames": [
-    "api.vapinetwork.ai"
-   ],
-   "network": "eip155:8453",
-   "resources": 7,
-   "resources_burst": 0,
-   "resources_clean": 7,
-   "settlement": {
-    "days_active_30d": 18,
-    "payments_30d": 33016,
-    "repeat_payers_30d": 103,
-    "unique_payers_30d": 211
-   }
-  },
-  {
-   "catalogue_calls_30d": 4992,
-   "catalogue_payers_30d": 604,
+   "catalogue_calls_30d": 5099,
+   "catalogue_payers_30d": 606,
    "hostnames": [
     "agent-data-tools.revmesh2074.workers.dev",
     "glyphcall.com",
@@ -516,36 +519,19 @@
     "web.glyphcall.com"
    ],
    "network": "eip155:8453",
-   "resources": 325,
-   "resources_burst": 87,
-   "resources_clean": 73,
+   "resources": 326,
+   "resources_burst": 86,
+   "resources_clean": 72,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 5681,
-    "repeat_payers_30d": 50,
-    "unique_payers_30d": 182
+    "payments_30d": 5849,
+    "repeat_payers_30d": 53,
+    "unique_payers_30d": 187
    }
   },
   {
-   "catalogue_calls_30d": 108824,
-   "catalogue_payers_30d": 462,
-   "hostnames": [
-    "agent.pocket.network"
-   ],
-   "network": "eip155:8453",
-   "resources": 121,
-   "resources_burst": 0,
-   "resources_clean": 66,
-   "settlement": {
-    "days_active_30d": 30,
-    "payments_30d": 108765,
-    "repeat_payers_30d": 105,
-    "unique_payers_30d": 177
-   }
-  },
-  {
-   "catalogue_calls_30d": 354,
-   "catalogue_payers_30d": 79,
+   "catalogue_calls_30d": 353,
+   "catalogue_payers_30d": 81,
    "hostnames": [
     "laso.finance"
    ],
@@ -555,13 +541,30 @@
    "resources_clean": 4,
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 1758,
-    "repeat_payers_30d": 79,
-    "unique_payers_30d": 174
+    "payments_30d": 1854,
+    "repeat_payers_30d": 81,
+    "unique_payers_30d": 178
    }
   },
   {
-   "catalogue_calls_30d": 24808,
+   "catalogue_calls_30d": 108763,
+   "catalogue_payers_30d": 461,
+   "hostnames": [
+    "agent.pocket.network"
+   ],
+   "network": "eip155:8453",
+   "resources": 122,
+   "resources_burst": 0,
+   "resources_clean": 68,
+   "settlement": {
+    "days_active_30d": 30,
+    "payments_30d": 108572,
+    "repeat_payers_30d": 100,
+    "unique_payers_30d": 175
+   }
+  },
+  {
+   "catalogue_calls_30d": 36522,
    "catalogue_payers_30d": 924,
    "hostnames": [
     "api.mrscraper.com"
@@ -571,10 +574,10 @@
    "resources_burst": 0,
    "resources_clean": 6,
    "settlement": {
-    "days_active_30d": 17,
-    "payments_30d": 27067,
+    "days_active_30d": 18,
+    "payments_30d": 41791,
     "repeat_payers_30d": 158,
-    "unique_payers_30d": 165
+    "unique_payers_30d": 166
    }
   }
  ],
@@ -589,24 +592,24 @@
    "category": "other",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 1066,
+    "payments_30d": 975,
     "repeat_payers_30d": 25,
     "unique_payers_30d": 346
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "POST",
    "network": "eip155:8453",
    "noise": "single_payer",
    "price_usd": 0.1,
    "probe": {
-    "checked_at": "2026-12-12T05:02:07Z",
+    "checked_at": "2026-12-13T06:24:27Z",
     "outcome": "x402_challenge"
    },
    "service": "BotPay NFT Mint",
    "settlement": {
-    "days_active_30d": 4,
-    "payments_30d": 1066,
+    "days_active_30d": 3,
+    "payments_30d": 975,
     "repeat_payers_30d": 25,
     "unique_payers_30d": 346
    },
@@ -615,102 +618,102 @@
   },
   {
    "catalogue": {
-    "calls_30d": 23430,
-    "last_called_at": "2026-12-11T17:53:49.168Z",
-    "payers_30d": 53,
+    "calls_30d": 23446,
+    "last_called_at": "2026-12-12T17:54:43.448Z",
+    "payers_30d": 52,
     "signal": "strong"
    },
    "category": "market_data",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 23866,
-    "repeat_payers_30d": 37,
-    "unique_payers_30d": 53
+    "payments_30d": 23879,
+    "repeat_payers_30d": 36,
+    "unique_payers_30d": 52
    },
    "first_seen": "20261013T095132Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.01,
    "probe": {
-    "checked_at": "2026-12-12T03:35:37Z",
+    "checked_at": "2026-12-13T05:17:30Z",
     "outcome": "x402_challenge"
    },
    "service": "Agents Trust",
    "settlement": {
     "days_active_30d": 31,
-    "payments_30d": 23866,
-    "repeat_payers_30d": 37,
-    "unique_payers_30d": 53
+    "payments_30d": 23879,
+    "repeat_payers_30d": 36,
+    "unique_payers_30d": 52
    },
    "url": "https://api.agents-trust.com/recommend",
    "verdict": "verified_paid"
   },
   {
    "catalogue": {
-    "calls_30d": 327,
-    "last_called_at": "2026-12-11T15:37:12.541Z",
-    "payers_30d": 17,
+    "calls_30d": 330,
+    "last_called_at": "2026-12-12T01:01:37.913Z",
+    "payers_30d": 18,
     "signal": "strong"
    },
    "category": "search",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 380,
-    "repeat_payers_30d": 14,
-    "unique_payers_30d": 45
+    "payments_30d": 388,
+    "repeat_payers_30d": 15,
+    "unique_payers_30d": 47
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.005,
    "probe": {
-    "checked_at": "2026-12-12T03:45:18Z",
+    "checked_at": "2026-12-13T05:27:06Z",
     "outcome": "x402_challenge"
    },
    "service": null,
    "settlement": {
     "days_active_30d": 28,
-    "payments_30d": 380,
-    "repeat_payers_30d": 14,
-    "unique_payers_30d": 45
+    "payments_30d": 388,
+    "repeat_payers_30d": 15,
+    "unique_payers_30d": 47
    },
    "url": "https://api.you.com/v1/search",
    "verdict": "verified_paid"
   },
   {
    "catalogue": {
-    "calls_30d": 610,
-    "last_called_at": "2026-12-11T06:23:05.598Z",
+    "calls_30d": 622,
+    "last_called_at": "2026-12-12T04:31:27.941Z",
     "payers_30d": 15,
     "signal": "strong"
    },
    "category": "ai_inference",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 752,
-    "repeat_payers_30d": 15,
-    "unique_payers_30d": 40
+    "payments_30d": 790,
+    "repeat_payers_30d": 16,
+    "unique_payers_30d": 41
    },
    "first_seen": "20261028T211643Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "POST",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.001,
    "probe": {
-    "checked_at": "2026-12-12T03:52:11Z",
+    "checked_at": "2026-12-13T05:25:55Z",
     "outcome": "x402_challenge"
    },
    "service": "OpenCheap",
    "settlement": {
     "days_active_30d": 30,
-    "payments_30d": 752,
-    "repeat_payers_30d": 15,
-    "unique_payers_30d": 40
+    "payments_30d": 790,
+    "repeat_payers_30d": 16,
+    "unique_payers_30d": 41
    },
    "url": "https://api.opencheap.si/v1/chat/completions",
    "verdict": "verified_paid"
@@ -725,24 +728,24 @@
    "category": "data_transformation",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 353,
+    "payments_30d": 342,
     "repeat_payers_30d": 21,
-    "unique_payers_30d": 48
+    "unique_payers_30d": 47
    },
    "first_seen": "20261023T101134Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.25,
    "probe": {
-    "checked_at": "2026-12-12T04:43:25Z",
+    "checked_at": "2026-12-13T06:07:13Z",
     "outcome": "x402_challenge"
    },
    "service": "Peerlytics",
    "settlement": {
-    "days_active_30d": 20,
-    "payments_30d": 269,
+    "days_active_30d": 21,
+    "payments_30d": 271,
     "repeat_payers_30d": 13,
     "unique_payers_30d": 39
    },
@@ -764,20 +767,20 @@
     "unique_payers_30d": 33
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "POST",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.001,
    "probe": {
-    "checked_at": "2026-12-12T03:37:53Z",
+    "checked_at": "2026-12-13T05:34:52Z",
     "outcome": "x402_challenge"
    },
    "service": "RAVN",
    "settlement": {
-    "days_active_30d": 19,
-    "payments_30d": 67,
-    "repeat_payers_30d": 7,
+    "days_active_30d": 20,
+    "payments_30d": 70,
+    "repeat_payers_30d": 8,
     "unique_payers_30d": 32
    },
    "url": "https://app.ravn.exchange/api/v1/x402/quote",
@@ -785,41 +788,41 @@
   },
   {
    "catalogue": {
-    "calls_30d": 63,
-    "last_called_at": "2026-12-08T13:57:34.974Z",
+    "calls_30d": 62,
+    "last_called_at": "2026-12-11T21:57:49.867Z",
     "payers_30d": 9,
     "signal": "moderate"
    },
    "category": "ai_inference",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 90,
-    "repeat_payers_30d": 8,
-    "unique_payers_30d": 23
+    "payments_30d": 98,
+    "repeat_payers_30d": 9,
+    "unique_payers_30d": 26
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "POST",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.001,
    "probe": {
-    "checked_at": "2026-12-12T04:04:32Z",
+    "checked_at": "2026-12-13T05:27:50Z",
     "outcome": "x402_challenge"
    },
    "service": null,
    "settlement": {
-    "days_active_30d": 26,
-    "payments_30d": 90,
-    "repeat_payers_30d": 8,
-    "unique_payers_30d": 23
+    "days_active_30d": 27,
+    "payments_30d": 98,
+    "repeat_payers_30d": 9,
+    "unique_payers_30d": 26
    },
    "url": "https://gamemaxxing.baes.so/api/agent/v1/search",
    "verdict": "verified_paid"
   },
   {
    "catalogue": {
-    "calls_30d": 1206,
+    "calls_30d": 1203,
     "last_called_at": "2026-12-07T16:14:57.535Z",
     "payers_30d": 22,
     "signal": "strong"
@@ -827,18 +830,18 @@
    "category": "market_data",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 1239,
+    "payments_30d": 1233,
     "repeat_payers_30d": 11,
-    "unique_payers_30d": 31
+    "unique_payers_30d": 30
    },
    "first_seen": "20260917T014702Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.001,
    "probe": {
-    "checked_at": "2026-12-12T04:07:33Z",
+    "checked_at": "2026-12-13T05:47:35Z",
     "outcome": "x402_challenge"
    },
    "service": "x402 Carbon Retirement API",
@@ -853,32 +856,32 @@
   },
   {
    "catalogue": {
-    "calls_30d": 107,
-    "last_called_at": "2026-12-11T17:34:05.815Z",
+    "calls_30d": 108,
+    "last_called_at": "2026-12-12T01:56:01.908Z",
     "payers_30d": 16,
     "signal": "strong"
    },
    "category": "utility",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 118,
+    "payments_30d": 129,
     "repeat_payers_30d": 8,
     "unique_payers_30d": 22
    },
    "first_seen": "20260917T110319Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.001,
    "probe": {
-    "checked_at": "2026-12-12T03:37:17Z",
+    "checked_at": "2026-12-13T05:26:55Z",
     "outcome": "x402_challenge"
    },
    "service": null,
    "settlement": {
-    "days_active_30d": 21,
-    "payments_30d": 118,
+    "days_active_30d": 22,
+    "payments_30d": 129,
     "repeat_payers_30d": 8,
     "unique_payers_30d": 22
    },
@@ -895,25 +898,25 @@
    "category": "ai_inference",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 52,
-    "repeat_payers_30d": 8,
+    "payments_30d": 48,
+    "repeat_payers_30d": 7,
     "unique_payers_30d": 18
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.001,
    "probe": {
-    "checked_at": "2026-12-12T04:00:51Z",
+    "checked_at": "2026-12-13T05:44:49Z",
     "outcome": "x402_challenge"
    },
    "service": "AgentWire",
    "settlement": {
-    "days_active_30d": 23,
-    "payments_30d": 52,
-    "repeat_payers_30d": 8,
+    "days_active_30d": 22,
+    "payments_30d": 48,
+    "repeat_payers_30d": 7,
     "unique_payers_30d": 18
    },
    "url": "https://cdp-agent-0-01.onrender.com/",
@@ -929,13 +932,13 @@
    "category": "utility",
    "entity_settlement": null,
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.002,
    "probe": {
-    "checked_at": "2026-12-12T03:51:06Z",
+    "checked_at": "2026-12-13T05:41:10Z",
     "outcome": "x402_challenge"
    },
    "service": null,
@@ -958,25 +961,25 @@
    "category": "blockchain_data",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 45,
-    "repeat_payers_30d": 7,
+    "payments_30d": 46,
+    "repeat_payers_30d": 8,
     "unique_payers_30d": 17
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.002,
    "probe": {
-    "checked_at": "2026-12-12T03:50:38Z",
+    "checked_at": "2026-12-13T05:41:00Z",
     "outcome": "x402_challenge"
    },
    "service": "Hyperliquid Funding Extremes",
    "settlement": {
-    "days_active_30d": 16,
-    "payments_30d": 45,
-    "repeat_payers_30d": 7,
+    "days_active_30d": 17,
+    "payments_30d": 46,
+    "repeat_payers_30d": 8,
     "unique_payers_30d": 17
    },
    "url": "https://hl-tool.darren-pi.workers.dev/v1/funding/extremes",
@@ -992,24 +995,24 @@
    "category": "utility",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 149,
+    "payments_30d": 153,
     "repeat_payers_30d": 4,
     "unique_payers_30d": 17
    },
    "first_seen": "20261118T191127Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.005,
    "probe": {
-    "checked_at": "2026-12-12T03:47:22Z",
+    "checked_at": "2026-12-13T05:40:05Z",
     "outcome": "x402_challenge"
    },
    "service": null,
    "settlement": {
-    "days_active_30d": 22,
-    "payments_30d": 149,
+    "days_active_30d": 23,
+    "payments_30d": 153,
     "repeat_payers_30d": 4,
     "unique_payers_30d": 17
    },
@@ -1026,130 +1029,28 @@
    "category": "other",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 35,
-    "repeat_payers_30d": 7,
+    "payments_30d": 30,
+    "repeat_payers_30d": 6,
     "unique_payers_30d": 17
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.001,
    "probe": {
-    "checked_at": "2026-12-12T04:00:07Z",
+    "checked_at": "2026-12-13T05:44:31Z",
     "outcome": "x402_challenge"
    },
    "service": "Kansai ADS-B Live API",
    "settlement": {
-    "days_active_30d": 19,
-    "payments_30d": 35,
-    "repeat_payers_30d": 7,
+    "days_active_30d": 18,
+    "payments_30d": 30,
+    "repeat_payers_30d": 6,
     "unique_payers_30d": 17
    },
    "url": "https://x402-adsb.x402-adsb-worker.workers.dev/aircraft",
-   "verdict": "verified_paid"
-  },
-  {
-   "catalogue": {
-    "calls_30d": 4,
-    "last_called_at": "2026-11-16T13:58:25.187Z",
-    "payers_30d": 1,
-    "signal": "minimal"
-   },
-   "category": "ai_inference",
-   "entity_settlement": {
-    "days_active_30d": null,
-    "payments_30d": 33,
-    "repeat_payers_30d": 1,
-    "unique_payers_30d": 16
-   },
-   "first_seen": "20261115T010844Z",
-   "last_seen": "20261211T221812Z",
-   "method": "GET",
-   "network": "eip155:8453",
-   "noise": "single_payer",
-   "price_usd": 0.084,
-   "probe": {
-    "checked_at": "2026-12-12T05:02:25Z",
-    "outcome": "x402_challenge"
-   },
-   "service": "AgentGas by DevX",
-   "settlement": {
-    "days_active_30d": 13,
-    "payments_30d": 33,
-    "repeat_payers_30d": 1,
-    "unique_payers_30d": 16
-   },
-   "url": "https://agentgas.madebydevx.com/v1/gas",
-   "verdict": "verified_paid"
-  },
-  {
-   "catalogue": {
-    "calls_30d": 1,
-    "last_called_at": "2026-11-24T18:04:44.377Z",
-    "payers_30d": 1,
-    "signal": "minimal"
-   },
-   "category": "identity_reputation",
-   "entity_settlement": {
-    "days_active_30d": null,
-    "payments_30d": 899,
-    "repeat_payers_30d": 5,
-    "unique_payers_30d": 16
-   },
-   "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
-   "method": "POST",
-   "network": "eip155:8453",
-   "noise": "single_payer",
-   "price_usd": 0.1,
-   "probe": {
-    "checked_at": "2026-12-12T04:58:16Z",
-    "outcome": "x402_challenge"
-   },
-   "service": "Deepline GTM API",
-   "settlement": {
-    "days_active_30d": 23,
-    "payments_30d": 899,
-    "repeat_payers_30d": 5,
-    "unique_payers_30d": 16
-   },
-   "url": "https://stable-deepline.dev/api/company/enrich",
-   "verdict": "verified_paid"
-  },
-  {
-   "catalogue": {
-    "calls_30d": 34,
-    "last_called_at": "2026-12-02T19:36:23.296Z",
-    "payers_30d": 10,
-    "signal": "moderate"
-   },
-   "category": "ai_inference",
-   "entity_settlement": {
-    "days_active_30d": null,
-    "payments_30d": 31,
-    "repeat_payers_30d": 3,
-    "unique_payers_30d": 15
-   },
-   "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
-   "method": "GET",
-   "network": "eip155:8453",
-   "noise": "none",
-   "price_usd": 0.005,
-   "probe": {
-    "checked_at": "2026-12-12T04:17:41Z",
-    "outcome": "x402_challenge"
-   },
-   "service": null,
-   "settlement": {
-    "days_active_30d": 20,
-    "payments_30d": 31,
-    "repeat_payers_30d": 3,
-    "unique_payers_30d": 15
-   },
-   "url": "https://www.robbiegeorgephotography.com/v1/query/atomic/robbie-george-biography-plate",
    "verdict": "verified_paid"
   },
   {
@@ -1163,27 +1064,129 @@
    "entity_settlement": {
     "days_active_30d": null,
     "payments_30d": 45,
-    "repeat_payers_30d": 7,
-    "unique_payers_30d": 15
+    "repeat_payers_30d": 6,
+    "unique_payers_30d": 16
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.01,
    "probe": {
-    "checked_at": "2026-12-12T03:51:14Z",
+    "checked_at": "2026-12-13T05:41:12Z",
     "outcome": "x402_challenge"
    },
    "service": "HTTP Security Headers Check",
    "settlement": {
-    "days_active_30d": 24,
+    "days_active_30d": 25,
     "payments_30d": 45,
-    "repeat_payers_30d": 7,
-    "unique_payers_30d": 15
+    "repeat_payers_30d": 6,
+    "unique_payers_30d": 16
    },
    "url": "https://headers.use.x402atlas.com/",
+   "verdict": "verified_paid"
+  },
+  {
+   "catalogue": {
+    "calls_30d": 22,
+    "last_called_at": "2026-12-03T21:11:53.285Z",
+    "payers_30d": 7,
+    "signal": "moderate"
+   },
+   "category": "market_data",
+   "entity_settlement": {
+    "days_active_30d": null,
+    "payments_30d": 41,
+    "repeat_payers_30d": 3,
+    "unique_payers_30d": 16
+   },
+   "first_seen": "20261123T074310Z",
+   "last_seen": "20261213T004158Z",
+   "method": "POST",
+   "network": "eip155:8453",
+   "noise": "none",
+   "price_usd": 0.001,
+   "probe": {
+    "checked_at": "2026-12-13T05:50:54Z",
+    "outcome": "x402_challenge"
+   },
+   "service": null,
+   "settlement": {
+    "days_active_30d": 11,
+    "payments_30d": 41,
+    "repeat_payers_30d": 3,
+    "unique_payers_30d": 16
+   },
+   "url": "https://outbid.sh/v1/chat/completions",
+   "verdict": "verified_paid"
+  },
+  {
+   "catalogue": {
+    "calls_30d": 1,
+    "last_called_at": "2026-11-24T18:04:44.377Z",
+    "payers_30d": 1,
+    "signal": "minimal"
+   },
+   "category": "identity_reputation",
+   "entity_settlement": {
+    "days_active_30d": null,
+    "payments_30d": 891,
+    "repeat_payers_30d": 5,
+    "unique_payers_30d": 16
+   },
+   "first_seen": "20260914T104921Z",
+   "last_seen": "20261213T004158Z",
+   "method": "POST",
+   "network": "eip155:8453",
+   "noise": "single_payer",
+   "price_usd": 0.1,
+   "probe": {
+    "checked_at": "2026-12-13T06:21:06Z",
+    "outcome": "x402_challenge"
+   },
+   "service": "Deepline GTM API",
+   "settlement": {
+    "days_active_30d": 22,
+    "payments_30d": 891,
+    "repeat_payers_30d": 5,
+    "unique_payers_30d": 16
+   },
+   "url": "https://stable-deepline.dev/api/company/enrich",
+   "verdict": "verified_paid"
+  },
+  {
+   "catalogue": {
+    "calls_30d": 24,
+    "last_called_at": "2026-12-12T18:15:22.266Z",
+    "payers_30d": 10,
+    "signal": "moderate"
+   },
+   "category": "ai_inference",
+   "entity_settlement": {
+    "days_active_30d": null,
+    "payments_30d": 29,
+    "repeat_payers_30d": 1,
+    "unique_payers_30d": 15
+   },
+   "first_seen": "20260914T104921Z",
+   "last_seen": "20261213T004158Z",
+   "method": "GET",
+   "network": "eip155:8453",
+   "noise": "none",
+   "price_usd": 0.005,
+   "probe": {
+    "checked_at": "2026-12-13T05:15:47Z",
+    "outcome": "x402_challenge"
+   },
+   "service": null,
+   "settlement": {
+    "days_active_30d": 20,
+    "payments_30d": 29,
+    "repeat_payers_30d": 1,
+    "unique_payers_30d": 15
+   },
+   "url": "https://www.robbiegeorgephotography.com/v1/query/atomic/robbie-george-biography-plate",
    "verdict": "verified_paid"
   },
   {
@@ -1201,13 +1204,13 @@
     "unique_payers_30d": 15
    },
    "first_seen": "20260914T104921Z",
-   "last_seen": "20261211T221812Z",
+   "last_seen": "20261213T004158Z",
    "method": "GET",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.01,
    "probe": {
-    "checked_at": "2026-12-12T03:51:03Z",
+    "checked_at": "2026-12-13T05:41:09Z",
     "outcome": "x402_challenge"
    },
    "service": "SSL/TLS Certificate Check",
@@ -1222,36 +1225,36 @@
   },
   {
    "catalogue": {
-    "calls_30d": 22,
-    "last_called_at": "2026-12-03T21:11:53.285Z",
-    "payers_30d": 7,
+    "calls_30d": 65,
+    "last_called_at": "2026-12-11T17:28:03.363Z",
+    "payers_30d": 9,
     "signal": "moderate"
    },
-   "category": "market_data",
+   "category": "identity_reputation",
    "entity_settlement": {
     "days_active_30d": null,
-    "payments_30d": 37,
-    "repeat_payers_30d": 3,
+    "payments_30d": 101,
+    "repeat_payers_30d": 4,
     "unique_payers_30d": 15
    },
-   "first_seen": "20261123T074310Z",
-   "last_seen": "20261211T221812Z",
+   "first_seen": "20260928T114809Z",
+   "last_seen": "20261213T004158Z",
    "method": "POST",
    "network": "eip155:8453",
    "noise": "none",
    "price_usd": 0.001,
    "probe": {
-    "checked_at": "2026-12-12T04:15:16Z",
+    "checked_at": "2026-12-13T05:34:53Z",
     "outcome": "x402_challenge"
    },
-   "service": null,
+   "service": "x402-payment-test",
    "settlement": {
-    "days_active_30d": 10,
-    "payments_30d": 37,
-    "repeat_payers_30d": 3,
+    "days_active_30d": 15,
+    "payments_30d": 101,
+    "repeat_payers_30d": 4,
     "unique_payers_30d": 15
    },
-   "url": "https://outbid.sh/v1/chat/completions",
+   "url": "https://x402.agentindex.world/x402-echo",
    "verdict": "verified_paid"
   }
  ]
